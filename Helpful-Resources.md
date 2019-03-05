@@ -1,3 +1,16 @@
+Eclipse FAQ What support is there for creating custom text editors
+  <https://wiki.eclipse.org/FAQ_What_support_is_there_for_creating_custom_text_editors%3F>
+
+  > org.eclipse.ui.workbench.texteditor.
+  > This plug-in couples the text framework to the Eclipse Platform. You can't use the features provided here without
+  > being part of a running Eclipse workbench. In particular, this plug-in supports text editors that appear in the
+  > workbench editor area and features a large collection of Action subclasses for manipulating the contents of an editor,
+  > as well as support for annotations, incremental search, and more. If you're designing a text editor for use within the
+  > Eclipse Platform, you'll be subclassing the AbstractTextEditor class found in this plug-in. This abstract editor
+  > contains most of the functionality of the default text editor in Eclipse but without making any assumptions about
+  > where the content being edited is stored; it does not have to be in the workspace. This plug-in is appropriate for use
+  > in an RCP application that requires text editing support.
+
 Eclipse help page
   <https://help.eclipse.org/2018-12/index.jsp>
 

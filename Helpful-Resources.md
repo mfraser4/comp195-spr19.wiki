@@ -21,6 +21,9 @@ Eclipse project downloads page
 Eclipse source code
   <https://git.eclipse.org/c/>
 
+Eclipse UI guidelines
+  <https://wiki.eclipse.org/User_Interface_Guidelines#UI_Checklist>
+
 Naming conventions for plug-in development environments
   <https://wiki.eclipse.org/Naming_Conventions>
 

@@ -15,6 +15,11 @@ Eclipse FAQ What support is there for creating custom text editors
 Eclipse help page
   <https://help.eclipse.org/2018-12/index.jsp>
 
+Eclipse IDE Plug-in Development: Plug-ins, Features, Update Sites and IDE Extensions
+  > You can open an Editor via the current active page. For this you need the EditorInput object and the ID for the editor 
+  > which is defined in the "org.eclipse.ui.editors" extension point.
+  <https://www.vogella.com/tutorials/EclipseEditors/article.html#eclipse-editors>
+
 Eclipse project downloads page
   <https://download.eclipse.org/eclipse/downloads/>
 

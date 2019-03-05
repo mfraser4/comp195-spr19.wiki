@@ -1,3 +1,6 @@
+Detach Eclipse view resource
+  <https://exploreeclipse.blogspot.com/2014/08/opening-eclipse-editor-or-view-in.html> 
+
 Eclipse FAQ What support is there for creating custom text editors
   <https://wiki.eclipse.org/FAQ_What_support_is_there_for_creating_custom_text_editors%3F>
 

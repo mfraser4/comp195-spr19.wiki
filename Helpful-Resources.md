@@ -1,7 +1,8 @@
 Eclipse FAQ What support is there for creating custom text editors
   <https://wiki.eclipse.org/FAQ_What_support_is_there_for_creating_custom_text_editors%3F>
 
-  > org.eclipse.ui.workbench.texteditor.
+  > org.eclipse.ui.workbench.texteditor
+
   > This plug-in couples the text framework to the Eclipse Platform. You can't use the features provided here without
   > being part of a running Eclipse workbench. In particular, this plug-in supports text editors that appear in the
   > workbench editor area and features a large collection of Action subclasses for manipulating the contents of an editor,

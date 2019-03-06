@@ -33,7 +33,7 @@ Eclipse source code
   <https://git.eclipse.org/c/>
 
 Eclipse UI guidelines
-  <https://wiki.eclipse.org/User_Interface_Guidelines#UI_Checklist>
+  <https://wiki.eclipse.org/User_Interface_Guidelines>
 
 Naming conventions for plug-in development environments
   <https://wiki.eclipse.org/Naming_Conventions>

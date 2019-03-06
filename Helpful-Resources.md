@@ -1,3 +1,6 @@
+AbstractUIPlugin Tutorial
+  <https://www.programcreek.com/2011/09/how-eclipse-plugin-works-a-simple-menu/>
+
 Detach Eclipse view resource
   <https://exploreeclipse.blogspot.com/2014/08/opening-eclipse-editor-or-view-in.html> 
 

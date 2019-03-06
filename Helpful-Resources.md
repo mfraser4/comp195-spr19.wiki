@@ -35,6 +35,9 @@ Eclipse source code
 Eclipse UI guidelines
   <https://wiki.eclipse.org/User_Interface_Guidelines>
 
+Find cursor position in TextEditor
+  <https://stackoverflow.com/questions/6827797/how-to-get-cursor-position-in-an-eclipse-texteditor>
+
 Naming conventions for plug-in development environments
   <https://wiki.eclipse.org/Naming_Conventions>
 

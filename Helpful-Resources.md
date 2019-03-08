@@ -44,6 +44,9 @@ Eclipse UI guidelines
 Find cursor position in TextEditor
   <https://stackoverflow.com/questions/6827797/how-to-get-cursor-position-in-an-eclipse-texteditor>
 
+InlineAction class source code 
+  <https://github.com/eclipse/eclipse.jdt.ui/blob/master/org.eclipse.jdt.ui/ui/org/eclipse/jdt/ui/actions/InlineAction.java>
+
 Manipulating Java Code
   <https://help.eclipse.org/2018-12/index.jsp?topic=%2Forg.eclipse.jdt.doc.isv%2Fguide%2Fjdt_api_manip.htm&resultof=%22ast%22%20>
 

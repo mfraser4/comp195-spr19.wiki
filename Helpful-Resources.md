@@ -42,8 +42,7 @@ Find cursor position in TextEditor
   <https://stackoverflow.com/questions/6827797/how-to-get-cursor-position-in-an-eclipse-texteditor>
 
 Manipulating Java Code
-  <https://help.eclipse.org/2018-12/index.jsp>
-  search 'ast' and select the article 'Manipulating Java Code'
+  <https://help.eclipse.org/2018-12/index.jsp?topic=%2Forg.eclipse.jdt.doc.isv%2Fguide%2Fjdt_api_manip.htm&resultof=%22ast%22%20>
 
 Naming conventions for plug-in development environments
   <https://wiki.eclipse.org/Naming_Conventions>

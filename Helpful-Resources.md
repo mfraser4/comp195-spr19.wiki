@@ -1,3 +1,5 @@
+ABAP inline source information plug-in
+  <https://blogs.sap.com/2019/01/24/abap-code-insight-plugin-inline-code-information-in-eclipse/>
 AbstractUIPlugin Tutorial
   <https://www.programcreek.com/2011/09/how-eclipse-plugin-works-a-simple-menu/>
 

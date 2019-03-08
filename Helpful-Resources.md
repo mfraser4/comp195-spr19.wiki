@@ -43,6 +43,7 @@ Find cursor position in TextEditor
 
 Manipulating Java Code
   <https://help.eclipse.org/2018-12/index.jsp>
+  search 'ast' and select the article 'Manipulating Java Code'
 
 Naming conventions for plug-in development environments
   <https://wiki.eclipse.org/Naming_Conventions>

@@ -50,8 +50,11 @@ Find cursor position in TextEditor
 Get screen information from IJavaElement
   <https://stackoverflow.com/questions/11509401/how-to-get-the-screen-dimension-of-a-eclipse-view-and-ijavaelement>
 
-InlineAction class source code 
+InlineAction class source code
   <https://github.com/eclipse/eclipse.jdt.ui/blob/master/org.eclipse.jdt.ui/ui/org/eclipse/jdt/ui/actions/InlineAction.java>
+
+Install Maven on Windows 10
+  <https://dev-pages.info/how-to-install-maven-on-windows-10/>
 
 Manipulating Java Code
   <https://help.eclipse.org/2018-12/index.jsp?topic=%2Forg.eclipse.jdt.doc.isv%2Fguide%2Fjdt_api_manip.htm&resultof=%22ast%22%20>

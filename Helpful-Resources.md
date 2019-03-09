@@ -1,3 +1,6 @@
+\* Workspace setup for JDT UI contributions
+  <https://wiki.eclipse.org/JDT_UI/How_to_Contribute#Getting_the_code_into_your_workspace>
+
 ABAP inline source information plug-in
   <https://blogs.sap.com/2019/01/24/abap-code-insight-plugin-inline-code-information-in-eclipse/>
 

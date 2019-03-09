@@ -61,3 +61,6 @@ Naming conventions for plug-in development environments
 
 Source referencing in Eclipse
   <https://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.cdt.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fcdt%2Fcore%2Fmodel%2FISourceReference.html&anchor=getSource()>
+
+Registering editor actions
+  <https://help.eclipse.org/2018-12/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2Feditors_actions.htm&resultof=%22itexteditor%22%20>

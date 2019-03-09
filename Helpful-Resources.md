@@ -47,6 +47,9 @@ Edit text through ITextEditor
 Find cursor position in TextEditor
   <https://stackoverflow.com/questions/6827797/how-to-get-cursor-position-in-an-eclipse-texteditor>
 
+Get screen information from IJavaElement
+  <https://stackoverflow.com/questions/11509401/how-to-get-the-screen-dimension-of-a-eclipse-view-and-ijavaelement>
+
 InlineAction class source code 
   <https://github.com/eclipse/eclipse.jdt.ui/blob/master/org.eclipse.jdt.ui/ui/org/eclipse/jdt/ui/actions/InlineAction.java>
 

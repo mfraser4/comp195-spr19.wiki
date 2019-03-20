@@ -7,6 +7,9 @@ ABAP inline source information plug-in
 AbstractUIPlugin Tutorial
   <https://www.programcreek.com/2011/09/how-eclipse-plugin-works-a-simple-menu/>
 
+AST Manipulation
+  <https://www.eclipse.org/articles/article.php?file=Article-JavaCodeManipulation_AST/index.html>
+
 Build JDT instance from source code
   <https://stackoverflow.com/questions/16943750/how-to-build-eclipse-jdt-core-from-source-code-via-git>
 
